@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/srivatsan2007/Leetcode/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/srivatsan2007/Leetcode/tree/master/0292-nim-game) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/srivatsan2007/Leetcode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0836-rectangle-overlap](https://github.com/srivatsan2007/Leetcode/tree/master/0836-rectangle-overlap) |
@@ -107,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/srivatsan2007/Leetcode/tree/master/0001-two-sum) |
+| [0268-missing-number](https://github.com/srivatsan2007/Leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/srivatsan2007/Leetcode/tree/master/0283-move-zeroes) |
 | [0414-third-maximum-number](https://github.com/srivatsan2007/Leetcode/tree/master/0414-third-maximum-number) |
 | [0835-image-overlap](https://github.com/srivatsan2007/Leetcode/tree/master/0835-image-overlap) |
@@ -188,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/srivatsan2007/Leetcode/tree/master/0001-two-sum) |
+| [0268-missing-number](https://github.com/srivatsan2007/Leetcode/tree/master/0268-missing-number) |
 | [1096-brace-expansion-ii](https://github.com/srivatsan2007/Leetcode/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/srivatsan2007/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1386-cinema-seat-allocation](https://github.com/srivatsan2007/Leetcode/tree/master/1386-cinema-seat-allocation) |
@@ -204,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/srivatsan2007/Leetcode/tree/master/0268-missing-number) |
 | [0414-third-maximum-number](https://github.com/srivatsan2007/Leetcode/tree/master/0414-third-maximum-number) |
 | [1096-brace-expansion-ii](https://github.com/srivatsan2007/Leetcode/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/srivatsan2007/Leetcode/tree/master/1202-smallest-string-with-swaps) |
@@ -236,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/srivatsan2007/Leetcode/tree/master/0268-missing-number) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/srivatsan2007/Leetcode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [1386-cinema-seat-allocation](https://github.com/srivatsan2007/Leetcode/tree/master/1386-cinema-seat-allocation) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/srivatsan2007/Leetcode/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -320,6 +325,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/srivatsan2007/Leetcode/tree/master/0268-missing-number) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/srivatsan2007/Leetcode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/srivatsan2007/Leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/srivatsan2007/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
