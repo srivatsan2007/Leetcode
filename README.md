@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/srivatsan2007/Leetcode/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/srivatsan2007/Leetcode/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/srivatsan2007/Leetcode/tree/master/0032-longest-valid-parentheses) |
+| [0049-group-anagrams](https://github.com/srivatsan2007/Leetcode/tree/master/0049-group-anagrams) |
 | [0115-distinct-subsequences](https://github.com/srivatsan2007/Leetcode/tree/master/0115-distinct-subsequences) |
 | [0151-reverse-words-in-a-string](https://github.com/srivatsan2007/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/srivatsan2007/Leetcode/tree/master/0242-valid-anagram) |
@@ -117,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/srivatsan2007/Leetcode/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/srivatsan2007/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/srivatsan2007/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0049-group-anagrams](https://github.com/srivatsan2007/Leetcode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/srivatsan2007/Leetcode/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/srivatsan2007/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0268-missing-number](https://github.com/srivatsan2007/Leetcode/tree/master/0268-missing-number) |
@@ -201,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/srivatsan2007/Leetcode/tree/master/0001-two-sum) |
+| [0049-group-anagrams](https://github.com/srivatsan2007/Leetcode/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/srivatsan2007/Leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/srivatsan2007/Leetcode/tree/master/0268-missing-number) |
 | [1096-brace-expansion-ii](https://github.com/srivatsan2007/Leetcode/tree/master/1096-brace-expansion-ii) |
@@ -219,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/srivatsan2007/Leetcode/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/srivatsan2007/Leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/srivatsan2007/Leetcode/tree/master/0268-missing-number) |
 | [0414-third-maximum-number](https://github.com/srivatsan2007/Leetcode/tree/master/0414-third-maximum-number) |
