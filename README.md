@@ -121,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/srivatsan2007/Leetcode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/srivatsan2007/Leetcode/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/srivatsan2007/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0162-find-peak-element](https://github.com/srivatsan2007/Leetcode/tree/master/0162-find-peak-element) |
 | [0268-missing-number](https://github.com/srivatsan2007/Leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/srivatsan2007/Leetcode/tree/master/0283-move-zeroes) |
 | [0347-top-k-frequent-elements](https://github.com/srivatsan2007/Leetcode/tree/master/0347-top-k-frequent-elements) |
@@ -346,6 +347,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0162-find-peak-element](https://github.com/srivatsan2007/Leetcode/tree/master/0162-find-peak-element) |
 | [0268-missing-number](https://github.com/srivatsan2007/Leetcode/tree/master/0268-missing-number) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/srivatsan2007/Leetcode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/srivatsan2007/Leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
