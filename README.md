@@ -141,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0410-split-array-largest-sum](https://github.com/srivatsan2007/Leetcode/tree/master/0410-split-array-largest-sum) |
 | [0414-third-maximum-number](https://github.com/srivatsan2007/Leetcode/tree/master/0414-third-maximum-number) |
 | [0503-next-greater-element-ii](https://github.com/srivatsan2007/Leetcode/tree/master/0503-next-greater-element-ii) |
+| [0622-design-circular-queue](https://github.com/srivatsan2007/Leetcode/tree/master/0622-design-circular-queue) |
 | [0643-maximum-average-subarray-i](https://github.com/srivatsan2007/Leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [0658-find-k-closest-elements](https://github.com/srivatsan2007/Leetcode/tree/master/0658-find-k-closest-elements) |
 | [0739-daily-temperatures](https://github.com/srivatsan2007/Leetcode/tree/master/0739-daily-temperatures) |
@@ -323,6 +324,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/srivatsan2007/Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0622-design-circular-queue](https://github.com/srivatsan2007/Leetcode/tree/master/0622-design-circular-queue) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/srivatsan2007/Leetcode/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 ## Brainteaser
 |  |
@@ -463,9 +465,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/srivatsan2007/Leetcode/tree/master/0155-min-stack) |
+| [0622-design-circular-queue](https://github.com/srivatsan2007/Leetcode/tree/master/0622-design-circular-queue) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0503-next-greater-element-ii](https://github.com/srivatsan2007/Leetcode/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/srivatsan2007/Leetcode/tree/master/0739-daily-temperatures) |
+## Queue
+|  |
+| ------- |
+| [0622-design-circular-queue](https://github.com/srivatsan2007/Leetcode/tree/master/0622-design-circular-queue) |
 <!---LeetCode Topics End-->
