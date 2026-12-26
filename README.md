@@ -353,12 +353,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0100-same-tree](https://github.com/srivatsan2007/Leetcode/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/srivatsan2007/Leetcode/tree/master/0101-symmetric-tree) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/srivatsan2007/Leetcode/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/srivatsan2007/Leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/srivatsan2007/Leetcode/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/srivatsan2007/Leetcode/tree/master/0101-symmetric-tree) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/srivatsan2007/Leetcode/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [1202-smallest-string-with-swaps](https://github.com/srivatsan2007/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/srivatsan2007/Leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/srivatsan2007/Leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -376,6 +378,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0100-same-tree](https://github.com/srivatsan2007/Leetcode/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/srivatsan2007/Leetcode/tree/master/0101-symmetric-tree) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/srivatsan2007/Leetcode/tree/master/0230-kth-smallest-element-in-a-bst) |
 ## Matrix
 |  |
 | ------- |
@@ -486,4 +489,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0622-design-circular-queue](https://github.com/srivatsan2007/Leetcode/tree/master/0622-design-circular-queue) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/srivatsan2007/Leetcode/tree/master/0950-reveal-cards-in-increasing-order) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/srivatsan2007/Leetcode/tree/master/0230-kth-smallest-element-in-a-bst) |
 <!---LeetCode Topics End-->
